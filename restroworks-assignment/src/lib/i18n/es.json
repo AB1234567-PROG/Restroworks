@@ -1,0 +1,34 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "contact": "Contacto",
+    "products": "Productos"
+  },
+  "footer": {
+    "companyInfo": "Innovando soluciones para restaurantes desde 2025.",
+    "links": {
+      "privacy": "Política de Privacidad",
+      "terms": "Términos de Servicio",
+      "support": "Soporte"
+    },
+    "contact": "Correo: info@restroworks.com"
+  },
+  "pages": {
+    "home": {
+      "title": "Bienvenido a Restroworks",
+      "description": "Descubra soluciones innovadoras para restaurantes."
+    },
+    "contact": {
+      "title": "Contáctenos",
+      "description": "Póngase en contacto para soporte o consultas.",
+      "submit": "Enviar"
+    },
+    "products": {
+      "title": "Nuestros Productos",
+      "description": "Explore nuestra gama de productos."
+    }
+  },
+  "common": {
+    "copyright": "© {year} Restroworks. Todos los derechos reservados."
+  }
+}

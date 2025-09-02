@@ -1,0 +1,13 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Acerca de",
+    "products": "Productos",
+    "contact": "Contacto"
+  },
+  "footer": {
+    "copyright": "© 2025 Restroworks",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio"
+  }
+}
